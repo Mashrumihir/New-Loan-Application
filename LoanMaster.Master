@@ -1,0 +1,61 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="LoanMaster.master.cs" Inherits="New_Loan_Application.LoanMaster" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>HDFC Loans</title>
+</head>
+<body>
+<form runat="server">
+
+<table width="100%" border="1">
+
+    <!-- Header -->
+    <tr>
+        <td align="center">
+            <h2>HDFC Loans - Next Step to Dream</h2>
+        </td>
+    </tr>
+
+    <!-- Login info -->
+    <tr>
+        <td>
+            Logged In: UserEmail
+            <span style="float:right">
+                <asp:Button Text="Logout" runat="server" OnClick="btnLogout_Click" ID="btnLogout" CausesValidation="False" />
+            </span>
+        </td>
+    </tr>
+
+    <!-- Menu -->
+    <tr>
+        <td>
+            <asp:HyperLink NavigateUrl="Home.aspx" Text="Home" runat="server" /> |
+            <asp:HyperLink NavigateUrl="NewApplication.aspx" Text="New Application" runat="server" ID="btnNewApplication" /> |
+            <asp:HyperLink NavigateUrl="UpdateApplication.aspx" Text="Update Application" runat="server" /> |
+            <asp:HyperLink NavigateUrl="RemoveApplication.aspx" Text="Remove Application" runat="server" /> |
+            <asp:HyperLink NavigateUrl="ViewAll.aspx" Text="View All" runat="server" />
+        </td>
+    </tr>
+
+    <!-- Content -->
+    <tr>
+        <td>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </td>
+    </tr>
+
+    <!-- Footer -->
+    <tr>
+        <td>
+            <b>Contact Us:</b><br />
+            HDFC Loans Systems,<br />
+            Mumbai, Maharashtra, India
+        </td>
+    </tr>
+
+</table>
+
+</form>
+</body>
+</html>
